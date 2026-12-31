@@ -10,7 +10,7 @@
 > **Resting on warm moss** —— a sister Obsidian theme to [ForestRest](https://github.com/fengmz/ForestRest), pairing warm oat-cream surfaces and olive moss greens with a terracotta "enter-key stamp" accent.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](manifest.json)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](manifest.json)
 [![Obsidian](https://img.shields.io/badge/Obsidian-1.1.9%2B-purple.svg)](https://obsidian.md)
 [![Modes](https://img.shields.io/badge/modes-light%20%7C%20dark-a95332.svg)](https://github.com/fengmz/MossRest)
 [![GitHub](https://img.shields.io/badge/GitHub-fengmz%2FMossRest-181717.svg)](https://github.com/fengmz/MossRest)

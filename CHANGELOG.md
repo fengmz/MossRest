@@ -2,6 +2,14 @@
 
 All notable changes to **MossRest** will be documented in this file.
 
+## [1.0.1] - 2026-12-31
+
+### Fixed
+- Improved cursor, caret, active-line, and text-selection visibility inside deep-moss fenced code blocks:
+  - Added high-contrast cream-outlined I-beam pointer (`cursor: url(...)`) over `.HyperMD-codeblock*` and `pre`.
+  - Switched caret and active `.cm-cursor` inside code blocks to `#f7f1df` (`2px` width).
+  - Added subtle active-line highlight (`rgba(239, 228, 200, 0.09)`) and clearer selection fill inside code blocks.
+
 ## [1.0.0] - 2026-12-30
 
 ### Added
